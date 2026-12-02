@@ -1,3 +1,22 @@
+"""
+phishing_analyzer.py - early Python prototype of PhishGuard (rule set only)
+
+Before building the Chrome extension in src/extension/, we started the
+project as a Python command-line email analyzer (see docs/project-plan.md).
+This file contains the detection rules and helper functions from that
+prototype: brand/domain lists, suspicious TLDs, URL shorteners, phishing
+keywords, common misspellings, risky file extensions, and scoring caps.
+
+These rules were later ported to JavaScript (src/extension/rules.js).
+The prototype was not finished - the email-scoring logic itself lives in
+the extension - but the helpers below can be imported and tried out:
+
+    python3 -c "import phishing_analyzer as p; print(p.fake_brand('paypa1-secure.com'))"
+    -> paypal
+
+Uses only the Python standard library (no pip install needed).
+"""
+
 import re
 import sys
 from email import policy
@@ -199,13 +218,15 @@ BAD_FILES = [".exe", ".scr", ".js", ".vbs", ".bat", ".cmd", ".msi", ".jar", ".is
              ".php",      # webshells
              ".asp",      # malicious ASP webshells
              ".aspx",     # malicious ASP.NET webshells
-             ".cgi"       # malicious CGI scripts]
+             ".cgi",      # malicious CGI scripts
+]
 MACRO_FILES = [".docm", ".xlsm", ".pptm", 
     ".dotm",   # Word macro-enabled template
     ".xltm",   # Excel macro-enabled template
     ".ppam",   # PowerPoint add-in
     ".ppsm",   # PowerPoint macro-enabled slideshow
-    ".sldm"    # PowerPoint macro-enabled slide]
+    ".sldm",   # PowerPoint macro-enabled slide
+]
 ARCHIVES = [".zip", ".rar", ".7z", ".gz", ".tar", ".bz2", ".xz", ".cab", ".ace", ".arj", ".uue", 
    ".lzh", ".z", ".tgz", ".tbz", ".txz"]
 NORMAL_FILES = [".pdf", ".doc", ".docx", ".xls", ".xlsx", ".txt", ".jpg", ".png", ".jpeg", ".gif", 

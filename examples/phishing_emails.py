@@ -1,3 +1,12 @@
+"""
+Sample PHISHING emails. The analyzer should flag these as suspicious.
+All examples are fake and were written for testing - links do not work
+and the "attachment" is harmless text.
+
+Each entry is a raw email (headers + body). Paste the body into an HTML
+page or webmail draft to try PhishGuard on it.
+"""
+
 phishing_emails = {
     "PayPal spoof (look-alike domain + failed auth)": """\
 From: "PayPal Security" <service@paypa1-secure.com>

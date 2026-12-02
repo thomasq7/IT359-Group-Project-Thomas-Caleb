@@ -1,3 +1,11 @@
+"""
+Sample LEGITIMATE emails. The analyzer should give these a LOW score
+(used to check for false positives).
+
+Each entry is a raw email (headers + body). Paste the body into an HTML
+page or webmail draft to try PhishGuard on it.
+"""
+
 real_emails = {
     "Friend casual email": """\
 From: Sam Rivera <sam.rivera@gmail.com>

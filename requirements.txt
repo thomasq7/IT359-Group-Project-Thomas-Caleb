@@ -1,1 +1,11 @@
-
+# PhishGuard has NO third-party dependencies.
+#
+# Chrome extension (src/extension/): plain JavaScript, runs in Google Chrome
+#   (or any Chromium browser: Edge, Brave, Opera) with Manifest V3 support.
+#
+# Tests (tests/run_tests.js): Node.js 16+ using only built-in modules.
+#
+# Python prototype (src/python-prototype/): Python 3.8+ standard library only
+#   (re, sys, email, html.parser, urllib.parse).
+#
+# Nothing to pip install.

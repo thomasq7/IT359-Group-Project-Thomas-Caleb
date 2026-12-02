@@ -1,0 +1,38 @@
+# --- Operating system files ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Editors / IDEs ---
+.vscode/
+.idea/
+.spyproject/
+*.swp
+*~
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# --- Node ---
+node_modules/
+npm-debug.log*
+
+# --- Chrome extension packaging ---
+# Packed extensions and their private signing keys should never be committed
+*.crx
+*.pem
+*.zip
+
+# --- Secrets / local config ---
+.env
+*.log
+
+# --- Real email samples ---
+# Never commit real emails (personal data or live malware). Use examples/ instead.
+*.eml
+*.msg
