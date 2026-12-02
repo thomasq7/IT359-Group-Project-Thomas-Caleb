@@ -4,7 +4,7 @@
 
 PhishGuard is a Google Chrome extension that scans the websites and webmail messages you open, looks for common signs of phishing, and warns you with a color-coded risk banner before you click, log in, or download anything.
 
-📘 **Project report:** [`report/PhishGuard-Report.pdf`](report/PhishGuard-Report.pdf)
+📘 **Project report:** see the [`report/`](report/) folder
 📄 **Presentation slides:** [`docs/IT359-Presentation.pdf`](docs/IT359-Presentation.pdf)
 📋 **Project plan:** [`docs/project-plan.md`](docs/project-plan.md)
 
@@ -93,7 +93,7 @@ IT359-Group-Project-Thomas-Caleb/
 │   ├── phishing_emails.py      ← sample phishing emails (fake, safe)
 │   └── real_emails.py          ← sample legitimate emails (false-positive checks)
 ├── report/
-│   └── PhishGuard-Report.pdf   ← project report (PDF)
+│   └── (project report PDF)
 ├── docs/
 │   ├── IT359-Presentation.pdf  ← presentation slides
 │   └── project-plan.md         ← original project plan
