@@ -4,14 +4,14 @@
  * Runs rules.js + analyzer.js inside Node with a tiny fake "page"
  * (no browser and no npm packages needed).
  *
- *     node tests/run_tests.js
+ *     node src/tests/run_tests.js
  */
 
 const fs = require("fs");
 const path = require("path");
 const vm = require("vm");
 
-const EXT = path.join(__dirname, "..", "src", "extension");
+const EXT = path.join(__dirname, "..", "extension");
 
 // Builds a fake browser page: a hostname, some visible text, links,
 // images and (optionally) a password field.

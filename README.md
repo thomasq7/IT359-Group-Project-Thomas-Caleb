@@ -85,13 +85,13 @@ IT359-Group-Project-Thomas-Caleb/
 │   │   ├── content.js          ← runs on each page, shows the warning banner
 │   │   ├── popup.html          ← toolbar popup layout
 │   │   └── popup.js            ← fills the popup with the current page's result
-│   └── python-prototype/
-│       └── phishing_analyzer.py ← early Python version of the rule set (see note below)
-├── tests/
-│   └── run_tests.js            ← automated tests for the detection logic (Node.js)
-├── examples/
-│   ├── phishing_emails.py      ← sample phishing emails (fake, safe)
-│   └── real_emails.py          ← sample legitimate emails (false-positive checks)
+│   ├── python-prototype/
+│   │   └── phishing_analyzer.py ← early Python version of the rule set (see note below)
+│   ├── tests/
+│   │   └── run_tests.js        ← automated tests for the detection logic (Node.js)
+│   └── examples/
+│       ├── phishing_emails.py  ← sample phishing emails (fake, safe)
+│       └── real_emails.py      ← sample legitimate emails (false-positive checks)
 ├── report/
 │   └── (project report PDF)
 ├── docs/
@@ -205,7 +205,7 @@ Higher scores on GitHub and Outlook are partly **false positives**: those pages 
 
 ### Trying it with sample emails
 
-`examples/phishing_emails.py` and `examples/real_emails.py` contain safe, fake sample emails (a PayPal spoof, a Microsoft password scam with an IP-address link, a CEO gift-card scam, and an invoice with a `.pdf.exe` attachment, plus four legitimate emails). To try them, paste one into an email draft to yourself, or into a local HTML file with file-URL access enabled (Setup step 3), and compare PhishGuard's findings for the phishing versus the legitimate samples.
+`src/examples/phishing_emails.py` and `src/examples/real_emails.py` contain safe, fake sample emails (a PayPal spoof, a Microsoft password scam with an IP-address link, a CEO gift-card scam, and an invoice with a `.pdf.exe` attachment, plus four legitimate emails). To try them, paste one into an email draft to yourself, or into a local HTML file with file-URL access enabled (Setup step 3), and compare PhishGuard's findings for the phishing versus the legitimate samples.
 
 ### Adding your own rules
 
@@ -225,7 +225,7 @@ Then reload the extension (Setup step 4).
 The test script loads `rules.js` and `analyzer.js` into Node.js with a small simulated web page, so you don't need a browser or any packages:
 
 ```bash
-node tests/run_tests.js
+node src/tests/run_tests.js
 ```
 
 Expected output:
